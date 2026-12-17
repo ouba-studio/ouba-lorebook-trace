@@ -1,0 +1,43 @@
+{
+  "name": "@ouba-studio/ouba-lorebook-trace",
+  "version": "1.0.0",
+  "description": "Zero-dep MIT CLI & ESM library to simulate SillyTavern World Info / NovelAI Lorebook keyword trigger recursion, detect dead keys, and convert to AI Dungeon Story Cards.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ouba Studio <team@ouba.art>",
+  "homepage": "https://www.ouba.art/tools/lorebook-trigger-debugger",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ouba-studio/ouba-lorebook-trace.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ouba-studio/ouba-lorebook-trace/issues"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./formats": "./src/formats.mjs",
+    "./matcher": "./src/matcher.mjs",
+    "./simulator": "./src/simulator.mjs",
+    "./graph": "./src/graph.mjs"
+  },
+  "bin": {
+    "ouba-lorebook-trace": "./bin/ouba-lorebook-trace.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "sillytavern",
+    "lorebook",
+    "world-info",
+    "novelai",
+    "ai-dungeon",
+    "ai-roleplay",
+    "interactive-fiction",
+    "nodejs"
+  ]
+}

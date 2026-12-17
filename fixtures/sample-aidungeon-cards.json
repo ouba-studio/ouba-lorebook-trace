@@ -1,0 +1,16 @@
+[
+  {
+    "type": "location",
+    "title": "Sunlit Glasshouse",
+    "keys": "glasshouse, conservatory, orchids",
+    "value": "A rusted Victorian conservatory heated by geothermal vents beneath the marble tiles.",
+    "description": "Primary meeting location"
+  },
+  {
+    "type": "character",
+    "title": "Botanist Clara Reyes",
+    "keys": "Clara, Reyes, botanist",
+    "value": "Clara catalogs extinct alpine blooms inside the glasshouse and carries brass pruning shears.",
+    "description": "Lead NPC"
+  }
+]
