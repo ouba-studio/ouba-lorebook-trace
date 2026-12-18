@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ouba-studio/ouba-lorebook-trace",
+  "title": "Lorebook Trigger Debugger & World-Info Recursion Tracer MCP",
+  "description": "Zero-dependency MCP server for simulating SillyTavern World-Info & NovelAI Lorebook keyword trigger recursion cascades and cycle audits.",
+  "repository": {
+    "url": "https://github.com/ouba-studio/ouba-lorebook-trace",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://www.ouba.art/tools/lorebook-trigger-debugger",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/ouba-studio/ouba-lorebook-trace:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
