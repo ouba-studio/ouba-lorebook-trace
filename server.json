@@ -11,8 +11,10 @@
   "websiteUrl": "https://www.ouba.art/tools/lorebook-trigger-debugger",
   "packages": [
     {
-      "registryType": "oci",
-      "identifier": "ghcr.io/ouba-studio/ouba-lorebook-trace:1.0.0",
+      "registryType": "mcpb",
+      "identifier": "https://github.com/ouba-studio/ouba-lorebook-trace/releases/download/v1.0.0/ouba-lorebook-trace-mcp.mcpb",
+      "fileSha256": "8093c205ff0e3711a6ab88a91f6ca454c3c7ea110c46cd73edb3194a8740efe7",
+      "version": "1.0.0",
       "transport": {
         "type": "stdio"
       }
