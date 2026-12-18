@@ -1,0 +1,20 @@
+{
+  "name": "ouba-lorebook-trace",
+  "version": "1.0.0",
+  "description": "Trace recursive SillyTavern and Tavern V2/V3 lorebook and world-info trigger chains, scan depth, and token budget cutoffs.",
+  "author": {
+    "name": "Ouba Studio",
+    "url": "https://www.ouba.art"
+  },
+  "homepage": "https://www.ouba.art/tools/lorebook-trigger-debugger",
+  "repository": "https://github.com/ouba-studio/ouba-lorebook-trace",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "lorebook",
+    "world-info",
+    "sillytavern",
+    "interactive-fiction",
+    "token-budget"
+  ]
+}
